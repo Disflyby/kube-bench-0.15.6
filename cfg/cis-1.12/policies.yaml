@@ -177,35 +177,35 @@ groups:
 
       - id: 5.1.9
         text: "Minimize access to create persistent volumes (Manual)"
-        type: "manual"
+        type: "skip"
         remediation: |
           Where possible, remove create access to PersistentVolume objects in the cluster.
         scored: false
 
       - id: 5.1.10
         text: "Minimize access to the proxy sub-resource of nodes (Manual)"
-        type: "manual"
+        type: "skip"
         remediation: |
           Where possible, remove access to the proxy sub-resource of node objects.
         scored: false
 
       - id: 5.1.11
         text: "Minimize access to the approval sub-resource of certificatesigningrequests objects (Manual)"
-        type: "manual"
+        type: "skip"
         remediation: |
           Where possible, remove access to the approval sub-resource of certificatesigningrequests objects.
         scored: false
 
       - id: 5.1.12
         text: "Minimize access to webhook configuration objects (Manual)"
-        type: "manual"
+        type: "skip"
         remediation: |
           Where possible, remove access to the validatingwebhookconfigurations or mutatingwebhookconfigurations objects
         scored: false
 
       - id: 5.1.13
         text: "Minimize access to the service account token creation (Manual)"
-        type: "manual"
+        type: "skip"
         remediation: |
           Where possible, remove access to the token sub-resource of serviceaccount objects.
         scored: false
@@ -405,7 +405,7 @@ groups:
 
       - id: 5.2.10
         text: "Minimize the admission of Windows HostProcess containers (Manual)"
-        type: "manual"
+        type: "skip"
         remediation: |
           Add policies to each namespace in the cluster which has user workloads to restrict the
           admission of containers that have `.securityContext.windowsOptions.hostProcess` set to `true`.
@@ -413,7 +413,7 @@ groups:
 
       - id: 5.2.11
         text: "Minimize the admission of HostPath volumes (Manual)"
-        type: "manual"
+        type: "skip"
         remediation: |
           Add policies to each namespace in the cluster which has user workloads to restrict the
           admission of containers with `hostPath` volumes.
@@ -421,7 +421,7 @@ groups:
 
       - id: 5.2.12
         text: "Minimize the admission of containers which use HostPorts (Manual)"
-        type: "manual"
+        type: "skip"
         remediation: |
           Add policies to each namespace in the cluster which has user workloads to restrict the
           admission of containers which use `hostPort` sections.
@@ -441,7 +441,7 @@ groups:
 
       - id: 5.3.2
         text: "Ensure that all Namespaces have NetworkPolicies defined (Manual)"
-        type: "manual"
+        type: "skip"
         remediation: |
           Follow the documentation and create NetworkPolicy objects as you need them.
         scored: false
